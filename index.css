@@ -1,0 +1,37 @@
+/*
+General styling principles for the whole website
+*/
+
+h1,
+h2,
+h3,
+h4,
+h5,
+h6 {
+  font-family: "Arial", sans-serif;
+  margin-top: 0;
+}
+
+p {
+  font-family: "Arial", sans-serif;
+}
+
+footer {
+  display: block;
+}
+
+.itemisation {
+
+}
+
+.GTA-HEAD {
+  display: block;
+  text-align: center;
+  border-bottom-style: double;
+  margin-bottom: 40px;
+}
+
+.GTA-CONTACT {
+  position: absolute;
+  bottom: 0;
+}
