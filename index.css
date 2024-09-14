@@ -12,8 +12,26 @@ h6 {
   margin-top: 0;
 }
 
-p {
-  font-family: "Arial", sans-serif;
+.SubsectHead {
+  border-top-style: dashed;
+  border-top-width: 1px;
+  width: 50%;
+  margin-top: 40px;
+  padding: 5px;
+}
+
+iframe {
+  border: none;
+}
+
+.Pogopy {
+  border-style: solid;
+  border-width: 1px;
+}
+
+.NavBar {
+  border-bottom-style: double;
+  margin-bottom: 40px;
 }
 
 footer {
@@ -21,17 +39,30 @@ footer {
 }
 
 .itemisation {
-
+  
 }
 
 .GTA-HEAD {
   display: block;
   text-align: center;
   border-bottom-style: double;
-  margin-bottom: 40px;
 }
 
 .GTA-CONTACT {
-  position: absolute;
+  border-top-style: solid;
+  border-top-width: 1px;
+  position: sticky;
+  background: white;
+  padding: 5px;
   bottom: 0;
+}
+
+.GTA-CONTACT>p {
+  margin: 0;
+}
+
+.IntroTXT>p {
+  text-align: justify;
+  min-width: 800px;
+  max-width: 50%;
 }
