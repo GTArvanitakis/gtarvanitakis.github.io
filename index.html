@@ -7,15 +7,18 @@
     </head>
     <body>
         <div class="GTA-HEAD">
-            <h1>Georgios Theodoros Arvanitakis</h1>
-            <h2>Mathematics and Computer Science</h2>
-            <h3><a href="https://www.imperial.ac.uk/">Imperial College London</a></h3>
-            <h3>
-                <a href="https://www.imperial.ac.uk/computing/">Dept. of Computing</a>,
-                <a href="https://www.imperial.ac.uk/mathematics/">Dept. of Mathematics</a>,
-                <a href="https://www.imperial.ac.uk/mechanical-engineering/">Dept. of Mechanical Engineering</a>
-            </h3>
+            <div class="GTA-HEAD-TEXT">
+                <h1>Georgios Theodoros Arvanitakis</h1>
+                <h2>Mathematics and Computer Science</h2>
+                <h3><a href="https://www.imperial.ac.uk/">Imperial College London</a></h3>
+                <h3>
+                    <a href="https://www.imperial.ac.uk/computing/">Dept. of Computing</a>,
+                    <a href="https://www.imperial.ac.uk/mathematics/">Dept. of Mathematics</a>,
+                    <a href="https://www.imperial.ac.uk/mechanical-engineering/">Dept. of Mechanical Engineering</a>
+                </h3>
+            </div>
         </div>
+
 
         <div class="NavBar">
             <table>
@@ -24,6 +27,10 @@
                     <td>[<a href="music.html">Music</a>]</td>
                 </tr>
             </table>
+        </div>
+
+        <div class="GTA">
+            <img src="media/George_Arvanitakis.jpg"/>
         </div>
 
         <div class="IntroTXT">
@@ -97,7 +104,7 @@
             <h3 class="SubsectHead">Projects and Technical Experience</h3>
             <b>Undergraduate Research Opportunity: Computational Development of Ultrasound Modelling</b>
             <br> 
-            <img class="Pogopy" src="media/Pogopy%20overview.jpg"/>
+            <img class="Bordered" src="media/Pogopy%20overview.jpg"/>
             <ul>
                 <li>Constructing a Python package for processing files used by the
                     <a href="https://www.pogo.software">Pogo</a> simulation software
@@ -109,7 +116,7 @@
             </ul>
             <b>Mathematics Group Project: Tracking Lagrangian Particles in Rossby Waves</b>
             <br>
-            <img src="media/γ=0.1%20thresh=10.gif" width="800px" alt="Particle animation">
+            <img class="Bordered" src="media/γ=0.1%20thresh=10.gif" width="800px" alt="Particle animation">
             <ul>
                 <li>Constructed a periodic velocity field using inverse fourier transform</li>
                 <li>Evaluated and animated particle trajectories</li>
@@ -132,7 +139,6 @@
             </ul>
             <b>Assembler and Emulator for the AArch64 instruction set</b>
             <br>
-            <img src="media/20230622_235456_1_1724164529519.gif" width="600px"/>
             <ul>
                 <li>Wrote AArch64 assembly for the Raspberry Pi</li>
                 <li>Refactored codebase to minimise nested dependencies for C header files</li>

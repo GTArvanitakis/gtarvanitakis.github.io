@@ -15,7 +15,7 @@ h6 {
 .SubsectHead {
   border-top-style: dashed;
   border-top-width: 1px;
-  width: 50%;
+  width: min(1000px, 50%);
   margin-top: 40px;
   padding: 5px;
 }
@@ -24,12 +24,17 @@ iframe {
   border: none;
 }
 
-.Pogopy {
+img {
+  width: min(100%, 1000px);
+}
+
+.Bordered {
   border-style: solid;
   border-width: 1px;
 }
 
 .NavBar {
+  border-top-style: double;
   border-bottom-style: double;
   margin-bottom: 40px;
 }
@@ -42,10 +47,22 @@ footer {
   
 }
 
-.GTA-HEAD {
+.GTA-HEAD{
+  display: flex;
+}
+
+.GTA-HEAD-TEXT {
   display: block;
   text-align: center;
-  border-bottom-style: double;
+  width: 100%;
+}
+
+.GTA-LOGO {
+  width: 20%;
+}
+
+.GTA {
+  width: min(400px, 100%);
 }
 
 .GTA-CONTACT {
@@ -63,6 +80,5 @@ footer {
 
 .IntroTXT>p {
   text-align: justify;
-  min-width: 800px;
-  max-width: 50%;
+  width: min(1000px, 100%);
 }
