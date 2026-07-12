@@ -7,16 +7,14 @@
     </head>
     <body>
         <div class="GTA-HEAD">
-            <div class="GTA-HEAD-TEXT">
-                <h1>Georgios Theodoros Arvanitakis</h1>
-                <h2>Mathematics and Computer Science</h2>
-                <h3><a href="https://www.imperial.ac.uk/">Imperial College London</a></h3>
-                <h3>
-                    <a href="https://www.imperial.ac.uk/computing/">Dept. of Computing</a>,
-                    <a href="https://www.imperial.ac.uk/mathematics/">Dept. of Mathematics</a>,
-                    <a href="https://www.imperial.ac.uk/mechanical-engineering/">Dept. of Mechanical Engineering</a>
-                </h3>
-            </div>
+            <h1>Georgios Theodoros Arvanitakis</h1>
+            <h2>Mathematics and Computer Science</h2>
+            <h3><a href="https://www.imperial.ac.uk/">Imperial College London</a></h3>
+            <h3>
+                <a href="https://www.imperial.ac.uk/computing/">Dept. of Computing</a>,
+                <a href="https://www.imperial.ac.uk/mathematics/">Dept. of Mathematics</a>,
+                <a href="https://www.imperial.ac.uk/mechanical-engineering/">Dept. of Mechanical Engineering</a>
+            </h3>
         </div>
 
 
@@ -33,7 +31,7 @@
             <img src="media/George_Arvanitakis.jpg" alt="George Arvanitakis"/>
         </div>
 
-        <div class="IntroTXT">
+        <div class="NormalBody">
             <p>
                 I am a 4<sup>th</sup> Year Mathematics and Computer Science student at Imperial College London.
                 I am passionate about computer simulations of physical phenomena, and
@@ -45,8 +43,8 @@
             </p>
         </div>
 
-        <div>
-            <h3 class="SubsectHead">Interests:</h3>
+        <div class="NormalBody">
+            <h3 class="Section">Interests:</h3>
             <ul>
                 <li>Algorithms</li>
                 <li>Computer Simulations</li>
@@ -57,8 +55,8 @@
             </ul>
         </div>
 
-        <div>
-            <h3 class="SubsectHead">Education: </h3>
+        <div class="NormalBody">
+            <h3 class="Section">Education: </h3>
             <ul>
                 <li>
                     <b>MEng Mathematics and Computer Science</b>
@@ -101,7 +99,7 @@
                                 <li>Finite Elements: Numerical Analysis and Implementation</li>
                             </ul>
                         </li>
-<li>
+                        <li>
                             Fourth Year: Pending
                             <ul>
                                 <li>Quantum Computing</li>
@@ -127,9 +125,9 @@
             </ul>
         </div>
 
-        <div>
-            <h3 class="SubsectHead">Work Experience</h3>
-            <b>Placement: Non-Destructive Evaluation group (Summer 2025)</b>
+        <div class="NormalBody">
+            <h3 class="Section">Work Experience</h3>
+            <h4 class="Subsection">Placement: Non-Destructive Evaluation group (Summer 2025)</h4>
             <ul>
                 <li>Built upon the Python package written from UROP project in 2024 on the Pogo
                 finite element software.</li>
@@ -141,11 +139,20 @@
                     <a href="https://github.com/firedrakeproject/firedrake">Firedrake</a>.
                 </li>
             </ul>
+        </div>
+        <div class="NormalBody">
+            <h3 class="Section">Projects and Technical Experience</h3>
+            <h4 class="Subsection">Reducing the Energy Dissipation of a Finite Element Vertical Slice Frontogenesis Model</h4>
+            <video class="Figure" width="800px" alt="Animation of a vertical slice model" autoplay muted controls>
+                <source src="media/vertical_slice.mp4" type="video/mp4">
+                An amination of a vertical slice model would be shown here but your browser does not support the video tag...
+            </video>
+            <ul>
 
-            <h3 class="SubsectHead">Projects and Technical Experience</h3>
-            <b>Undergraduate Research Opportunity: Computational Development of Ultrasound Modelling</b>
-            <br> 
-            <img class="Bordered" src="media/Pogopy%20overview.jpg" alt="A diagram showing how PogoPy fits in the general Pogo workflow"/>
+            </ul>
+
+            <h4 class="Subsection">Undergraduate Research Opportunity: Computational Development of Ultrasound Modelling</h4> 
+            <img class="Figure" src="media/Pogopy%20overview.jpg" alt="A diagram showing how PogoPy fits in the general Pogo workflow"/>
             <ul>
                 <li>Constructing a Python package for processing files used by the
                     <a href="https://www.pogo.software">Pogo</a> simulation software
@@ -155,44 +162,42 @@
                 <li>Streamlined loading and saving by abstracting binary file operations and reducing coupling</li>
                 <li>See the poster about PogoPy <a href="media/Pogopy%20poster.pdf">here</a></li>
             </ul>
-            <b>Mathematics Group Project: Tracking Lagrangian Particles in Rossby Waves</b>
-            <br>
-            <img class="Bordered" src="media/γ=0.1%20thresh=10.gif" width="800px" alt="Particle animation">
+            <h4 class="Subsection">Mathematics Group Project: Tracking Lagrangian Particles in Rossby Waves</h4>
+            <img class="Figure" src="media/γ=0.1%20thresh=10.gif" width="800px" alt="Particle animation">
             <ul>
                 <li>Constructed a periodic velocity field using inverse fourier transform</li>
                 <li>Evaluated and animated particle trajectories</li>
                 <li>Applied scaling to a non-dimensional model</li>
                 <li>Implemented clustering and drifting measurements</li>
             </ul>
-            <b>Compiler for the WACC programming language</b>
+            <h4 class="Subsection">Compiler for the WACC programming language</h4>
             <ul>
                 <li>Constructed a synta and semamtic analysier using off the self tools</li>
                 <li>Created an abstract representation of the program</li>
                 <li>Created a bash script to run the tests</li>
                 <li>Wrote back-end in AArch64</li>
             </ul>
-            <b>PINTOS Operating System</b>
+            <h4 class="Subsection">PINTOS Operating System</h4>
             <ul>
                 <li>Contributed to a large code base, respecting the code style used</li>
                 <li>Explored different approached with the team</li>
                 <li>Formulated a design document and demonstrating code functionality using diagrams</li>
                 <li>Implemented interrupt handling, thread management, scheduling, and user program management</li>
             </ul>
-            <b>Assembler and Emulator for the AArch64 instruction set</b>
-            <br>
+            <h4 class="Subsection">Assembler and Emulator for the AArch64 instruction set</h4>
             <ul>
                 <li>Wrote AArch64 assembly for the Raspberry Pi</li>
                 <li>Refactored codebase to minimise nested dependencies for C header files</li>
                 <li>Debugged using industry standard utilities such as GNU Debugger</li>
                 <li>Developed time management skills: splitting the work among members and setting deadlines</li>
             </ul>
-            <b>Ethics on Child Labour in Cobalt Mines</b>
+            <h4 class="Subsection">Ethics on Child Labour in Cobalt Mines</h4>
             <ul>
                 <li>Created a video to raise awareness of an ethical issue</li>
                 <li>Conducted secondary research and compared material from different sources</li>
                 <li>Presented different perspectives - for both the consumers and the industry</li>
             </ul>
-            <b>Cryptography and Hash Techniques</b>
+            <h4 class="Subsection">Cryptography and Hash Techniques</h4>
             <ul>
                 <li>Examined the suitability of each technique in different applications</li>
                 <li>Conducted experiments to measure various aspects of performance
