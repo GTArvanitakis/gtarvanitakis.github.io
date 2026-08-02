@@ -45,12 +45,6 @@ iframe {
 }
 
 
-.Figure {
-  width: 100%;
-  border-style: solid;
-  border-width: 1px;
-}
-
 .NavBar {
   width: min(1000px, 100%);
   border-top-style: double;
@@ -97,6 +91,28 @@ img {
   text-align: justify;
   width: min(1000px, 100%);
 }
+/* Figures (images and animations) */
+.figure > p {
+  margin-top: 0px;
+  margin-bottom: 0.5em;
+  font-style: italic;
+}
+
+.figure {
+  margin-bottom: 1.5em;
+}
+
+.figure > img {
+  width: 100%;
+  border-style: solid;
+  border-width: 1px;
+}
+
+.figure > video {
+  width: 100%;
+  border-style: solid;
+  border-width: 1px;
+}
 
 /* Styling for details.
 Adapted from 
@@ -122,8 +138,8 @@ details > summary {
   cursor: pointer;
 }
 
-details > p {
-  border-radius: 0 0 10px 10px;
+details > .details-interior {
+  /* border-radius: 0 0 10px 10px; */
   background-color: #dddddd;
   padding: 2px 6px;
   margin: 0;

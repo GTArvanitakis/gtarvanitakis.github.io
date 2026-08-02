@@ -7,13 +7,11 @@
     </head>
     <body>
         <div class="GTA-HEAD">
-            <h1>Georgios Theodoros Arvanitakis</h1>
-            <h2>Mathematics and Computer Science</h2>
+            <h1>Georgios Theodoros Arvanitakis, MEng</h1>
+            <h2>PhD in <a href="https://www.mfccdt.ac.uk/">"Mathematics for our Future Climate" (MFC CDT)</a></h2>
             <h3><a href="https://www.imperial.ac.uk/">Imperial College London</a></h3>
             <h3>
-                <a href="https://www.imperial.ac.uk/computing/">Dept. of Computing</a>,
-                <a href="https://www.imperial.ac.uk/mathematics/">Dept. of Mathematics</a>,
-                <a href="https://www.imperial.ac.uk/mechanical-engineering/">Dept. of Mechanical Engineering</a>
+                <a href="https://www.imperial.ac.uk/mathematics/">Dept. of Mathematics</a>
             </h3>
         </div>
 
@@ -33,25 +31,23 @@
 
         <div class="NormalBody">
             <p>
-                I am a 4<sup>th</sup> Year Mathematics and Computer Science student at Imperial College London.
-                I am passionate about computer simulations of physical phenomena, and
-                I am interested in pursuing a career in research.
+                I am a PhD student under the <a href="https://www.mfccdt.ac.uk/">EPSRC Centre for Doctoral Training in the Mathematics for our Future Climate</a>.
             </p>
             <p>
-                I am also the current webmaster of the <a href="https://icrailandtransport.github.io/site/#/">
-                Imperial College Rail and Transport Society.</a>
+                My project is titled: <a href="https://www.ma.imperial.ac.uk/~pberloff/project_coupled_model.pdf">"Developing Quasigeostrophic Coupled Ocean-Atmosphere Model"</a>,
+                supervised by <a href="https://www.ma.imperial.ac.uk/~pberloff">Prof. Pavel Berloff</a>.
             </p>
         </div>
 
         <div class="NormalBody">
-            <h3 class="Section">Interests:</h3>
+            <h3 class="Section">Interests: Computational Simulations of Physical Phenomena</h3>
             <ul>
-                <li>Algorithms</li>
-                <li>Computer Simulations</li>
-                <li>Computer Architecture</li>
-                <li>Acoustics</li>
-                <li>Computational Fluid Dynamics</li>
+                <li>Fluid Dynamics</li>
+                <li>Geophysics</li>
+                <li>Numerical Analysis</li>
                 <li>Software Engineering Design</li>
+                <li>Algorithms</li>
+                <li>Computer Architecture</li>
             </ul>
         </div>
 
@@ -59,7 +55,9 @@
             <h3 class="Section">Education: </h3>
             <ul>
                 <li>
-                    <b>MEng Mathematics and Computer Science</b>
+                    <b>MEng Mathematics and Computer Science - First Class Honours<br>
+                        Imperial College London <a href="https://www.imperial.ac.uk/computing/">Dept. of Computing</a> &
+                        <a href="https://www.imperial.ac.uk/mathematics/">Dept. of Mathematics</a>,</b>
                     <br>
                     <ul>
                         <li>First Year: First
@@ -100,7 +98,7 @@
                             </ul>
                         </li>
                         <li>
-                            Fourth Year: Pending
+                            Fourth Year: First
                             <ul>
                                 <li>Quantum Computing</li>
                                 <li>Machine Learning for Imaging</li>
@@ -127,7 +125,8 @@
 
         <div class="NormalBody">
             <h3 class="Section">Work Experience</h3>
-            <h4 class="Subsection">Placement: Non-Destructive Evaluation group (Summer 2025)</h4>
+            <h4 class="Subsection">Placement: Non-Destructive Evaluation group (<a href="https://profiles.imperial.ac.uk/p.huthwaite">Dr. Peter Huthwaite</a>, Summer 2025)<br>
+            <a href="https://www.imperial.ac.uk/mechanical-engineering/">Imperial College London, Dept. of Mechanical Engineering</a></h4>
             <ul>
                 <li>Built upon the Python package written from UROP project in 2024 on the Pogo
                 finite element software.</li>
@@ -146,99 +145,168 @@
             
             <details open>
                 <summary>
-                    Reducing the Energy Dissipation of a Finite Element Vertical Slice Frontogenesis Model
+                    Master Project 2025-2026: Reducing the Energy Dissipation of a Finite Element Vertical Slice Frontogenesis Model
                 </summary>
-                <video class="Figure" alt="Animation of a vertical slice model" autoplay muted controls loop>
-                    <source src="media/vertical_slice.mp4" type="video/mp4">
-                    An amination of a vertical slice model would be shown here but your browser does not support the video tag...
-                </video>
-                <ul></ul>
+                <div class="details-interior">
+                    Supervised by <a href="https://profiles.imperial.ac.uk/colin.cotter">Prof. Colin Cotter</a>
+                    <div class="figure">
+                    <video alt="Animation of a vertical slice model" autoplay muted controls loop>
+                        <source src="media/vertical_slice.mp4" type="video/mp4">
+                        An amination of a vertical slice model would be shown here but your browser does not support the video tag...
+                    </video>
+                    <p>Left plot: Root-Mean-Square of the out-of-slice velocity with solid lines and 
+                    the total energy of the model with dashed lines. Results with no smoothing shown in black. Red plots show the effect of
+                    Helmholtz smoothing along the vertical. We observe that there is a reduction in energy dissipation.</p>
+                    <p>Right field plots: Out-of-slice velocity with 
+                    a contour plot of the buoyancy field superimposed. 
+                    Horizontal axis (-10^6 m to 10^6 m) is longitude and the vertical axis (0 m to 10224.85 m) is altitude.
+                    Top right uses no smoothing while bottom right applies smoothing along the vertical.</p>
+                    </div>
+                    <ul>
+                        <li>Implemented the Incompressible Eady-Boussinesq vertical slice atmospheric model 
+                            (<a href="https://doi.org/10.1016/j.jcp.2017.04.006">Yamazaki et al. 2017</a> and 
+                            <a href="https://doi.org/10.1016/j.jcp.2022.111542">Egan et al. 2022</a>)
+                            using a structured mesh and a monolithic Finite Element approach 
+                            (<a href="https://doi.org/10.1007/s13137-023-00236-7">Cotter and Shipton, 2023</a>).
+                        </li>
+                        
+                        <li>Employed the regularisation approach developed by Leray 
+                            using the Helmholtz smoothing kernel 
+                            (<a href="https://www.jstor.org/stable/30046309">Cheskidov et al. 2005</a>).
+                        </li>
+                        <li>Tuning the regularisation parameter leads to a reduction of the numerical dissipation 
+                            of the model's energy. This is achieved without increasing the resolution of the mesh.
+                        </li>
+                    </ul>
+                </div>
             </details>
             
 
             <details open>
                 <summary>
-                    Undergraduate Research Opportunity: Computational Development of Ultrasound Modelling
+                    Undergraduate Research Opportunity (Summer 2024): Computational Development of Ultrasound Modelling
                 </summary>
-                <img class="Figure" src="media/Pogopy%20overview.jpg" alt="A diagram showing how PogoPy fits in the general Pogo workflow"/>
-                <ul>
-                    <li>Constructing a Python package for processing files used by the
-                        <a href="https://www.pogo.software">Pogo</a> simulation software
-                    </li>
-                    <li>Design of a framework which allows backwards compatibility</li>
-                    <li>Use of type-hints and run-time type checks to help users minimise precision-related bugs</li>
-                    <li>Streamlined loading and saving by abstracting binary file operations and reducing coupling</li>
-                    <li>See the poster about PogoPy <a href="media/Pogopy%20poster.pdf">here</a></li>
-                </ul>
+                <div class="details-interior">
+                    Supervised by <a href="https://profiles.imperial.ac.uk/p.huthwaite">Dr. Peter Huthwaite</a>.
+                    <div class="figure">
+                    <img src="media/Pogopy%20overview.jpg" alt="A diagram showing how PogoPy fits in the general Pogo workflow"/>
+                    <p>Diagram showing where PogoPy fits within the workflow for Pogo.</p>
+                    </div>
+                    <ul>
+                        <li>Constructing a Python package for processing files used by the
+                            <a href="https://www.pogo.software">Pogo</a> simulation software
+                        </li>
+                        <li>Design of a framework which allows backwards compatibility</li>
+                        <li>Use of type-hints and run-time type checks to help users minimise precision-related bugs</li>
+                        <li>Streamlined loading and saving by abstracting binary file operations and reducing coupling</li>
+                        <li>See the poster about PogoPy <a href="media/Pogopy%20poster.pdf">here</a></li>
+                    </ul>
+                </div>
             </details>
 
             <details open>
                 <summary>
-                    Mathematics Group Project: Tracking Lagrangian Particles in Rossby Waves
+                    Mathematics Group Project (Summer 2024): Tracking Lagrangian Particles in Rossby Waves
                 </summary>
-                <video class="Figure" alt="Animation of a vertical slice model" autoplay muted controls loop>
-                    <source src="media/tracking_particles.mp4" type="video/mp4">
-                    An amination showing particles in a field of Rossby Waves with some measurements would be shown here but your browser does not support the video tag...
-                </video>
-                <ul>
-                    <li>Constructed a periodic velocity field using inverse fourier transform</li>
-                    <li>Evaluated and animated particle trajectories</li>
-                    <li>Applied scaling to a non-dimensional model</li>
-                    <li>Implemented clustering and drifting measurements</li>
-                </ul>
+                <div class="details-interior">
+                    Supervised by <a href="https://www.ma.imperial.ac.uk/~pberloff">Prof. Pavel Berloff</a>.
+                    <div class="figure">
+                    <video alt="Animation of a vertical slice model" autoplay muted controls loop>
+                        <source src="media/tracking_particles.mp4" type="video/mp4">
+                        An amination showing particles in a field of Rossby Waves with some measurements would be shown here but your browser does not support the video tag...
+                    </video>
+                    <p>An animation of 36 particles in a field of Rossby waves.
+                    They are initially arranged in a grid pattern.</p>
+
+                    <p>Top row shows (left to right):
+                        <br><b>(a)</b> Stream function,
+                        <br><b>(b)</b> Potential Function, 
+                        <br><b>(c)</b> Velocity Field, and 
+                        <br><b>(d)</b> Particle locations with concentrations.</p>
+                    <p>
+                    <p>Bottom row shows (left to right): 
+                        <br><b>(e)</b> Number of particles with concentration above 10 times their initial,
+                        <br><b>(f)</b> Sum of concentrations of all particles with concentration above 10 times their initial,
+                        <br><b>(g)</b> The average horisontal velocity of all particles, and
+                        <br><b>(h)</b> The average distance of each particle from its initial position.
+                    </p>
+
+                    <p> 
+                        The concentration of some particles increases <b>(d)</b>, <b>(e)</b>, <b>(f)</b>. This indicates clustering.
+                        We also observe that on average particles drift to the west (negative horizontal velocity <b>(g)</b>)
+                    </p>
+                    </div>
+
+                    <ul>
+                        <li>Constructed a periodic velocity field using inverse fourier transform</li>
+                        <li>Evaluated and animated particle trajectories</li>
+                        <li>Applied scaling to a non-dimensional model</li>
+                        <li>Implemented clustering and drifting measurements</li>
+                    </ul>
+                </div>
+                </details>
             </details>
 
             <details open>
                 <summary>
                     Compiler for the WACC programming language
                 </summary>
-                <ul>
-                    <li>Constructed a synta and semamtic analysier using off the self tools</li>
-                    <li>Created an abstract representation of the program</li>
-                    <li>Created a bash script to run the tests</li>
-                    <li>Wrote back-end in AArch64</li>
-                </ul>
+                <div class="details-interior">
+                    <ul>
+                        <li>Constructed a synta and semamtic analysier using off the self tools</li>
+                        <li>Created an abstract representation of the program</li>
+                        <li>Created a bash script to run the tests</li>
+                        <li>Wrote back-end in AArch64</li>
+                    </ul>
+                </div>
             </details>
 
             <details open>
                 <summary>
                     PINTOS Operating System
                 </summary>
+                <div class="details-interior">
                 <ul>
                     <li>Contributed to a large code base, respecting the code style used</li>
                     <li>Explored different approached with the team</li>
                     <li>Formulated a design document and demonstrating code functionality using diagrams</li>
                     <li>Implemented interrupt handling, thread management, scheduling, and user program management</li>
                 </ul>
+                </div>
             </details>
 
             <details open>
                 <summary>
                     Assembler and Emulator for the AArch64 instruction set
                 </summary>
+                <div class="details-interior">
                 <ul>
                     <li>Wrote AArch64 assembly for the Raspberry Pi</li>
                     <li>Refactored codebase to minimise nested dependencies for C header files</li>
                     <li>Debugged using industry standard utilities such as GNU Debugger</li>
                     <li>Developed time management skills: splitting the work among members and setting deadlines</li>
                 </ul>
+                </div>
             </details>
 
             <details open>
                 <summary>
                     Ethics on Child Labour in Cobalt Mines
                 </summary>
+                <div class="details-interior">
                 <ul>
                     <li>Created a video to raise awareness of an ethical issue</li>
                     <li>Conducted secondary research and compared material from different sources</li>
                     <li>Presented different perspectives - for both the consumers and the industry</li>
                 </ul>
+                </div>
             </details>
             
             <details open>
                 <summary>
                     Cryptography and Hash Techniques
                 </summary>
+                <div class="details-interior">
                 <ul>
                     <li>Examined the suitability of each technique in different applications</li>
                     <li>Conducted experiments to measure various aspects of performance
@@ -246,6 +314,24 @@
                     <li>Depicted Object Oriented designs using UML diagramming techniques</li>
                     <li>Formulated a report summarising my findings</li>
                 </ul>
+                </div>
+            </details>
+
+            <details open>
+                <summary>
+                    Webmaster: Imperial College Rail and Transport Society
+                </summary>
+                <div class="details-interior">
+                    <div class="figure">
+                        <img src="media/ICRS_site_contact.png" alt="A screenshot of the linktree portion of the ICRTS Website"/>
+                        <p>Taking inspiration from Harry Beck's diagramatic tube map, I designed a new linktree page which 
+                        contains the links to the society's communication channels. We used it during the Welcome Fair in 2025.</p>
+                    </div>
+                <p>
+                    I was the Webmaster of the <a href="https://icrailandtransport.github.io/site/#/">
+                    Imperial College Rail and Transport Society</a> from 2023 to 2026.
+                </p>
+                </div>
             </details>
 
         </div>
