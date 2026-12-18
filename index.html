@@ -31,7 +31,7 @@
 
         <div class="NormalBody">
             <p>
-                I am a PhD student under the <a href="https://www.mfccdt.ac.uk/">EPSRC Centre for Doctoral Training in the Mathematics for our Future Climate</a>.
+                I am a PhD student under the <a href="https://www.mfccdt.ac.uk/">EPSRC Centre for Doctoral Training in the Mathematics for our Future Climate (MFC CDT)</a>.
             </p>
             <p>
                 My project is titled: <a href="https://www.ma.imperial.ac.uk/~pberloff/project_coupled_model.pdf">"Developing Quasigeostrophic Coupled Ocean-Atmosphere Model"</a>,
@@ -147,6 +147,52 @@
             
             <details open>
                 <summary>
+                    An Exploration of Ocean-Atmosphere Coupling (Group Project, Autumn 2026)
+                </summary>
+                <div class="details-interior">
+                    Supervised by <a href="https://www.ma.imperial.ac.uk/~dholm/">Prof. Darryl Holm</a>
+                    <div class="figure">
+                    <img src="media/gta_pdes_poster.jpg" alt="A diagram showing how PogoPy fits in the general Pogo workflow"/>
+                    <p>Myself alongside the poster our team have made.</p>
+                    <video alt="Animation of a vertical slice model" autoplay muted controls loop>
+                        <source src="media/coupling_poster_anim_shrinked.mp4" type="video/mp4">
+                        An animation of the fields shown in the second poster model would be shown here but your browser does not support the video tag...
+                    </video>
+                    <p>From left to right we have the magnitude of the velocity in the Atmosphere (ATM) and Ocean (OC) and the temperature 
+                    deviations in ATM and OC. One time unit is about 13.3 hours. From top to bottom we increase the value of the ATM->OC coupling parameter until 
+                    we reach the fully coupled model in the fifth row. Thereafter, we decrease the OC->ATM parameter. </p>
+                    </div>
+                    <ul>
+                        <li> Produced a poster during <a href="https://www.mfccdt.ac.uk/programme/overview/">the MFC CDT training in the first term.</a>
+                        </li>
+                        <li>Solved the deterministic climate model by 
+                            <a href="https://iopscience.iop.org/article/10.1088/1361-6544/ace1ce">Crisan et al. 2023</a>, 
+                            which employs the compressible 2D Navier-Stokes Equation for the atmosphere and its Incompressible
+                            version for the ocean.
+                        </li>
+                        <li> Adopted the Finite Element numerical discretisation by <a href="https://arxiv.org/abs/2603.26693"> Sharma and Korn, 2026</a>.
+                        </li>
+                        <li>By varying the two coupling parameters we discover:
+                            <ol>
+                                <li>The jet in the atmosphere is visible only when atmosphere does not influence the ocean. 
+                                    The (nearly steady) OC prevents the formation of large vortices in the ATM. 
+                                </li>
+                                <li>The formation of eddies in the ATM largely corresponds to those in OC unless there is zero coupling in one direction. </li>
+                                <li>Decreasing OC to ATM coupling still affects the Eddy stuctures in the ocean, demonstrating 
+                                    the presence of higher-order interactions through the feedback loop.
+                                </li>
+                                <li>When there is coupling in one direction we observe significant advection of the solution features from left to right.
+                                    This is severely reduced when we have coupling in both directions. The feedback loop seems to be blocking
+                                    some of the advection.
+                                </li>
+                            </ol>
+                        </li>
+                    </ul>
+                </div>
+            </details>
+
+            <details open>
+                <summary>
                     Master Project 2025-2026: Reducing the Energy Dissipation of a Finite Element Vertical Slice Frontogenesis Model
                 </summary>
                 <div class="details-interior">
@@ -154,7 +200,7 @@
                     <div class="figure">
                     <video alt="Animation of a vertical slice model" autoplay muted controls loop>
                         <source src="media/vertical_slice.mp4" type="video/mp4">
-                        An amination of a vertical slice model would be shown here but your browser does not support the video tag...
+                        An animation of a vertical slice model would be shown here but your browser does not support the video tag...
                     </video>
                     <p>Left plot: Root-Mean-Square of the out-of-slice velocity with solid lines and 
                     the total energy of the model with dashed lines. Results with no smoothing shown in black. Red plots show the effect of
@@ -215,7 +261,7 @@
                     <div class="figure">
                     <video alt="Animation of a vertical slice model" autoplay muted controls loop>
                         <source src="media/tracking_particles.mp4" type="video/mp4">
-                        An amination showing particles in a field of Rossby Waves with some measurements would be shown here but your browser does not support the video tag...
+                        An animation showing particles in a field of Rossby Waves with some measurements would be shown here but your browser does not support the video tag...
                     </video>
                     <p>An animation of 36 particles in a field of Rossby waves.
                     They are initially arranged in a grid pattern.</p>
@@ -229,7 +275,7 @@
                     <p>Bottom row shows (left to right): 
                         <br><b>(e)</b> Number of particles with concentration above 10 times their initial,
                         <br><b>(f)</b> Sum of concentrations of all particles with concentration above 10 times their initial,
-                        <br><b>(g)</b> The average horisontal velocity of all particles, and
+                        <br><b>(g)</b> The average horizontal velocity of all particles, and
                         <br><b>(h)</b> The average distance of each particle from its initial position.
                     </p>
 
@@ -255,7 +301,7 @@
                 </summary>
                 <div class="details-interior">
                     <ul>
-                        <li>Constructed a synta and semamtic analysier using off the self tools</li>
+                        <li>Constructed a syntax and semantic analyser using off the self tools</li>
                         <li>Created an abstract representation of the program</li>
                         <li>Created a bash script to run the tests</li>
                         <li>Wrote back-end in AArch64</li>
@@ -326,7 +372,7 @@
                 <div class="details-interior">
                     <div class="figure">
                         <img src="media/ICRS_site_contact.png" alt="A screenshot of the linktree portion of the ICRTS Website"/>
-                        <p>Taking inspiration from Harry Beck's diagramatic tube map, I designed a new linktree page which 
+                        <p>Taking inspiration from Harry Beck's diagrammatic tube map, I designed a new linktree page which 
                         contains the links to the society's communication channels. We used it during the Welcome Fair in 2025.</p>
                     </div>
                 <p>
